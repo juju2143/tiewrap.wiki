@@ -16,6 +16,8 @@ Holds some process-related variables, akin to its Node.js equivalent.
 
 String holding the Tiewrap version.
 
+# require
+
 # window
 
 ## height
