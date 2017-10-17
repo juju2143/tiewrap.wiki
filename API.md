@@ -1,4 +1,4 @@
-These are the built-in modules that comes with Tiewrap. Modules and properties in italics are planned, but not implemented yet. The version numbers in parentheses indicates the version in which the method first appeared in, or the requirements needed so this function would be defined.
+These are the built-in objects, methods and properties Tiewrap adds in the global object. Modules and properties in italics are planned, but not implemented yet. The version numbers in parentheses indicates the version in which the method first appeared in, or the requirements needed so this function would be defined.
 
 # alert(message, title)
 
