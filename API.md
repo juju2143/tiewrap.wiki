@@ -1,5 +1,9 @@
 These are the built-in modules that comes with Tiewrap. Modules and properties in italics are planned, but not implemented yet.
 
+# alert(message, title)
+
+See window.alert.
+
 # _canvas_
 
 Holds drawing-related properties, aims to be more or less compatible with its HTML5 equivalent.
@@ -14,28 +18,70 @@ Standard console object for writing to stdout/stderr.
 
 Holds some process-related methods and properties, akin to its Node.js equivalent.
 
-## argv
+## Methods
 
-Array holding command-line arguments.
-
-## quit(returnvalue)
+### quit(returnvalue)
 
 Immediately quits the program. Can take an optional return value as its argument.
 
     process.quit();
 
-## version
+## Properties
+
+### argv
+
+Array holding command-line arguments.
+
+### platform
+
+The operating system Tiewrap is running on.
+
+### version
 
 String holding the Tiewrap version, usually taken from `git describe`.
 
-# require
+### versions
+
+Array with the version numbers of each of the components Tiewrap has been compiled with.
+
+# require(path)
 
 Used to call another script as a module, Node.js-style.
 
-# _window_
+# window
 
 Holds methods and properties related to the SDL window.
 
-## _title_
+## Methods
+
+### alert(message, [title])
+
+Shows a modal message box with one button (OK) and blocks until the user acknowledged it. Parameters are optional. Also available as a global.
+
+## Properties
+
+### bordered
+
+### _enableScreenSaver_
+
+### _fullScreen_
+
+### innerHeight
+
+### innerWidth
+
+### opacity
+
+_(SDL 2.0.5+)_
+
+### screenX
+
+### screenY
+
+### subsystem
+
+### title
 
 Gets or sets the window's title.
+
+### _visible_
