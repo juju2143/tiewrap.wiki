@@ -20,17 +20,21 @@ Holds some process-related methods and properties, akin to its Node.js equivalen
 
 ## Methods
 
-### quit(returnvalue)
+### exit(code)
 
-Immediately quits the program. Can take an optional return value as its argument.
+Immediately quits the program with exit code given in process.exitCode. Can take an optional exit code as its argument that overrides process.exitCode.
 
-    process.quit();
+    process.exit();
 
 ## Properties
 
 ### argv
 
 Array holding command-line arguments.
+
+### exitCode
+
+Sets the exit code value for when the program terminates.
 
 ### platform
 
@@ -62,7 +66,9 @@ Shows a modal message box with one button (OK) and blocks until the user acknowl
 
 ### bordered
 
-### _enableScreenSaver_
+### brightness
+
+### enableScreenSaver
 
 ### _flags_
 
