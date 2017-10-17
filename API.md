@@ -64,6 +64,8 @@ Shows a modal message box with one button (OK) and blocks until the user acknowl
 
 ### _enableScreenSaver_
 
+### _flags_
+
 ### _fullScreen_
 
 ### innerHeight
