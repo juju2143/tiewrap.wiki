@@ -1,4 +1,4 @@
-These are the built-in modules that comes with Tiewrap. Modules and properties in italics are planned, but not implemented yet.
+These are the built-in modules that comes with Tiewrap. Modules and properties in italics are planned, but not implemented yet. The version numbers in parentheses indicates the version in which the method first appeared in, or the requirements needed so this function would be defined.
 
 # alert(message, title)
 
@@ -42,7 +42,7 @@ String holding the Tiewrap version, usually taken from `git describe`.
 
 ### versions
 
-Array with the version numbers of each of the components Tiewrap has been compiled with.
+Array with the version numbers of each of the components Tiewrap has been compiled with, currently duktape, sdl and tiewrap.
 
 # require(path)
 
@@ -54,7 +54,7 @@ Holds methods and properties related to the SDL window.
 
 ## Methods
 
-### alert(message, [title])
+### alert(message, title)
 
 Shows a modal message box with one button (OK) and blocks until the user acknowledged it. Parameters are optional. Also available as a global.
 
