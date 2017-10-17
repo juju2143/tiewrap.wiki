@@ -62,6 +62,18 @@ Holds methods and properties related to the SDL window.
 
 Shows a modal message box with one button (OK) and blocks until the user acknowledged it. Parameters are optional. Also available as a global.
 
+### _hide()_
+
+### _minimize()_
+
+### _maximize()_
+
+### _raise()_
+
+### _restore()_
+
+### _show()_
+
 ## Properties
 
 ### bordered
