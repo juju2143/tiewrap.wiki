@@ -2,7 +2,7 @@ These are the built-in objects, methods and properties Tiewrap adds in the globa
 
 # alert(message, title)
 
-See window.alert.
+Alias to window.alert.
 
 # _canvas_
 
@@ -13,6 +13,32 @@ Holds drawing-related properties, aims to be more or less compatible with its HT
 Standard console object for writing to stdout/stderr.
 
     console.log('Hello World!');
+
+## Methods
+
+### assert
+
+### debug
+
+Alias to console.log.
+
+### dir
+
+### error
+
+### exception
+
+Alias to console.error.
+
+### format
+
+### info
+
+### log
+
+### trace
+
+### warn
 
 # process
 
