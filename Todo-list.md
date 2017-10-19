@@ -1,0 +1,9 @@
+- [ ] Fire events registered with addEventListener (or similar) in the SDL event loop
+- [ ] Classes for things like images and audio (e.g. new Image() or new Audio())
+- [ ] Drawing commands (Canvas API?)
+- [ ] Filesystem and other utilities
+    - [x] process
+    - [x] window
+    - [ ] fs
+    - [ ] sockets
+- [ ] Require libraries/modules
