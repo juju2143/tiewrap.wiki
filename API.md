@@ -52,6 +52,10 @@ Immediately quits the program with exit code given in process.exitCode. Can take
 
     process.exit();
 
+### sleep(ms)
+
+Delays the script for a number of milliseconds.
+
 ## Properties
 
 ### argv
@@ -125,6 +129,8 @@ _(SDL 2.0.5+)_
 ### screenY
 
 ### subsystem
+
+Gets the name of the system it's running on.
 
 ### title
 
