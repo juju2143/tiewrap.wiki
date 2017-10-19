@@ -10,7 +10,7 @@ Holds drawing-related properties, aims to be more or less compatible with its HT
 
 # console
 
-Standard console object for writing to stdout/stderr.
+Standard console object for writing to stdout.
 
     console.log('Hello World!');
 
@@ -92,6 +92,8 @@ Holds methods and properties related to the SDL window.
 
 Shows a modal message box with one button (OK) and blocks until the user acknowledged it. Parameters are optional. Also available as a global.
 
+    alert("Hello, world!");
+
 ### _hide()_
 
 ### _minimize()_
@@ -108,9 +110,15 @@ Shows a modal message box with one button (OK) and blocks until the user acknowl
 
 ### bordered
 
+Enables or disables the window decorations.
+
 ### brightness
 
+Gets or sets the screen brightness between 0.0 and 1.0.
+
 ### enableScreenSaver
+
+Enables or disables the screensaver.
 
 ### _flags_
 
@@ -118,15 +126,25 @@ Shows a modal message box with one button (OK) and blocks until the user acknowl
 
 ### innerHeight
 
+Gets or sets the window's height.
+
 ### innerWidth
+
+Gets or sets the window's width.
 
 ### opacity
 
 _(SDL 2.0.5+)_
 
+Gets or sets the window's opacity, between 0.0 and 1.0.
+
 ### screenX
 
+Gets or sets the distance between the window and the screen's left edge.
+
 ### screenY
+
+Gets or sets the distance between the window and the screen's top edge.
 
 ### subsystem
 
