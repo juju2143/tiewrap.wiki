@@ -173,3 +173,9 @@ Gets the name of the system it's running on.
 Gets or sets the window's title.
 
 ### _visible_
+
+## Events
+
+### unload
+
+Fires when the application is about to close (e.g. the user clicked the close button or sent a SIGINT). The callback can return false to prevent the application from quitting.
