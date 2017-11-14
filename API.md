@@ -88,11 +88,17 @@ Holds methods and properties related to the SDL window.
 
 ## Methods
 
+### addEventListener(event, callback)
+
+Alias to window.on.
+
 ### alert(message, title)
 
 Shows a modal message box with one button (OK) and blocks until the user acknowledged it. Parameters are optional. Also available as a global.
 
     alert("Hello, world!");
+
+### _emit(event)_
 
 ### _hide()_
 
@@ -100,7 +106,19 @@ Shows a modal message box with one button (OK) and blocks until the user acknowl
 
 ### _maximize()_
 
+### off(event)
+
+Removes an event.
+
+### on(event, callback)
+
+Adds an event.
+
 ### _raise()_
+
+### removeEventListener(event)
+
+Alias to window.off.
 
 ### _restore()_
 
